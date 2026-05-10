@@ -1,0 +1,149 @@
+$date
+	Sun Mar 29 12:57:13 2026
+$end
+$version
+	Icarus Verilog
+$end
+$timescale
+	1ps
+$end
+$scope module tb_C_G $end
+$var wire 1 ! Z $end
+$var wire 1 " Y $end
+$var wire 1 # X $end
+$var wire 1 $ T $end
+$var wire 1 % S $end
+$var wire 1 & R $end
+$var wire 1 ' Q $end
+$var reg 1 ( A $end
+$var reg 1 ) B $end
+$var reg 1 * C $end
+$var reg 1 + D $end
+$scope module UUT $end
+$var wire 1 ( A $end
+$var wire 1 ) B $end
+$var wire 1 * C $end
+$var wire 1 + D $end
+$var wire 1 ' Q $end
+$var wire 1 & R $end
+$var wire 1 % S $end
+$var wire 1 # X $end
+$var wire 1 " Y $end
+$var wire 1 ! Z $end
+$var wire 1 $ T $end
+$upscope $end
+$upscope $end
+$enddefinitions $end
+$comment Show the parameter values. $end
+$dumpall
+$end
+#0
+$dumpvars
+0+
+0*
+0)
+0(
+0'
+0&
+0%
+1$
+1#
+0"
+1!
+$end
+#10000
+1"
+0#
+1'
+0$
+1%
+1+
+#20000
+0!
+0"
+0'
+0+
+1*
+#30000
+1!
+1"
+1'
+1+
+#40000
+0!
+1#
+1$
+0%
+0+
+0*
+1)
+#50000
+0"
+0#
+0'
+0$
+1%
+1+
+#60000
+1!
+1"
+1'
+1&
+0+
+1*
+#70000
+0'
+1+
+#80000
+0"
+1!
+1$
+0%
+0&
+1#
+0+
+0*
+0)
+1(
+#90000
+0!
+1"
+1'
+0$
+1%
+1+
+#100000
+1!
+0"
+0'
+0+
+1*
+#110000
+0!
+1"
+1'
+1+
+#120000
+1$
+0%
+0+
+0*
+1)
+#130000
+1!
+0"
+0'
+0$
+1%
+1+
+#140000
+0!
+1"
+1'
+1&
+0+
+1*
+#150000
+0'
+1+
+#160000

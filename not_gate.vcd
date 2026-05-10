@@ -1,0 +1,30 @@
+$date
+	Sat Mar 28 23:04:08 2026
+$end
+$version
+	Icarus Verilog
+$end
+$timescale
+	1ps
+$end
+$scope module tb_NOT_GATE $end
+$var wire 1 ! Y $end
+$var reg 1 " B $end
+$scope module uut $end
+$var wire 1 " B $end
+$var wire 1 ! Y $end
+$upscope $end
+$upscope $end
+$enddefinitions $end
+$comment Show the parameter values. $end
+$dumpall
+$end
+#0
+$dumpvars
+0"
+1!
+$end
+#10000
+0!
+1"
+#20000

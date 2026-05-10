@@ -1,0 +1,120 @@
+$date
+	Sun Apr 05 12:50:19 2026
+$end
+$version
+	Icarus Verilog
+$end
+$timescale
+	1ps
+$end
+$scope module tb_full_add $end
+$var wire 1 ! SUM $end
+$var wire 1 " M $end
+$var wire 1 # L $end
+$var wire 1 $ K $end
+$var wire 1 % J $end
+$var wire 1 & I $end
+$var wire 1 ' H $end
+$var wire 1 ( G $end
+$var wire 1 ) F $end
+$var wire 1 * E $end
+$var wire 1 + D $end
+$var wire 1 , CARRY $end
+$var reg 1 - A $end
+$var reg 1 . B $end
+$var reg 1 / C $end
+$scope module UUT $end
+$var wire 1 - A $end
+$var wire 1 . B $end
+$var wire 1 / C $end
+$var wire 1 , CARRY $end
+$var wire 1 + D $end
+$var wire 1 * E $end
+$var wire 1 ) F $end
+$var wire 1 ( G $end
+$var wire 1 ' H $end
+$var wire 1 & I $end
+$var wire 1 % J $end
+$var wire 1 $ K $end
+$var wire 1 # L $end
+$var wire 1 " M $end
+$var wire 1 ! SUM $end
+$upscope $end
+$upscope $end
+$enddefinitions $end
+$comment Show the parameter values. $end
+$dumpall
+$end
+#0
+$dumpvars
+0/
+0.
+0-
+0,
+1+
+1*
+1)
+1(
+0'
+0&
+1%
+1$
+0#
+1"
+0!
+$end
+#9500
+1!
+0(
+0%
+1/
+#19000
+0$
+0!
+1&
+1(
+0%
+0*
+0)
+0/
+1.
+#28500
+1,
+0"
+1#
+0!
+0(
+1/
+#38000
+0,
+1"
+0#
+1(
+1)
+0+
+0/
+0.
+1-
+#47500
+1,
+0"
+1#
+0!
+0(
+1/
+#57000
+1%
+1$
+0&
+0#
+1'
+1(
+0)
+0/
+1.
+#66500
+1!
+0(
+0%
+1/
+#76000

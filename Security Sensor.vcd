@@ -1,0 +1,76 @@
+$date
+	Sun Apr 05 13:44:02 2026
+$end
+$version
+	Icarus Verilog
+$end
+$timescale
+	1ps
+$end
+$scope module tb_S_S $end
+$var wire 1 ! X $end
+$var wire 1 " H $end
+$var wire 1 # G $end
+$var wire 1 $ F $end
+$var wire 1 % E $end
+$var wire 1 & D $end
+$var reg 1 ' A $end
+$var reg 1 ( B $end
+$var reg 1 ) C $end
+$scope module UUT $end
+$var wire 1 ' A $end
+$var wire 1 ( B $end
+$var wire 1 ) C $end
+$var wire 1 & D $end
+$var wire 1 % E $end
+$var wire 1 $ F $end
+$var wire 1 # G $end
+$var wire 1 " H $end
+$var wire 1 ! X $end
+$upscope $end
+$upscope $end
+$enddefinitions $end
+$comment Show the parameter values. $end
+$dumpall
+$end
+#0
+$dumpvars
+0)
+0(
+0'
+1&
+0%
+0$
+1#
+1"
+0!
+$end
+#9800
+1!
+0#
+1)
+#19600
+0"
+1%
+0)
+1(
+#29400
+1)
+#39200
+1"
+0&
+0)
+0(
+1'
+#49000
+0"
+1$
+1)
+#58800
+0$
+0)
+1(
+#68600
+1$
+1)
+#78400
